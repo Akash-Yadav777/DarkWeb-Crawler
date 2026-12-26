@@ -3,7 +3,6 @@
 A powerful, modular crawler built to explore `.onion` websites via the Tor network.  
 This tool scans dark web pages for **keywords**, detects potential **honeypots**, and stores **raw HTML** content for offline analysis.
 
----
 
 ## 📁 Project Structure
 
@@ -47,7 +46,7 @@ python main.py
 
 ---
 
-### ✅ इसमें सब शामिल है:
+### 
 - Crawler का परिचय
 - Folder structure
 - Requirements + Run Instructions
@@ -60,9 +59,6 @@ python main.py
 अब हम जाएंगे **Step 4: `seeds/` folder**  
 जिसमें दो files होंगी:
 
-- `hidden_wiki_links.txt` ✅
-- `leaked_forum_urls.txt` 🔸 (optional)
-
-क्या शुरू करें seeds वाली फाइलें?  
-अगर हाँ, तो `4` भेजिए ✅
+- `hidden_wiki_links.txt` 
+- `leaked_forum_urls.txt`  (optional)
 
